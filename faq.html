@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- PERSONALISE: page title and description (shown in search results) -->
+  <title>Frequently asked questions | StoryHarbour</title>
+  <meta name="description" content="Answers to common StoryHarbour questions about the free trial, billing, cancelling, offline reading, devices, audiobooks and family profiles.">
+  <meta name="author" content="Parth Pravin Kerai">
+  <meta name="theme-color" content="#123f85">
+
+  <!-- Icons: SVG for modern browsers, PNG fallback, and a touch icon for phones -->
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- One external stylesheet and one external script (loaded with defer) -->
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <!-- Skip link: lets keyboard users jump past the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Site header: identical on every page ===== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- PERSONALISE: brand name and logo -->
+      <a class="brand" href="index.html">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect width="40" height="40" rx="9" fill="#123f85"/>
+          <path d="M20 12.5c-3-2.2-6.4-2.9-10-2.5v13c3.6-.4 7 .3 10 2.5 3-2.2 6.4-2.9 10-2.5V10c-3.6-.4-7 .3-10 2.5z" fill="none" stroke="#f4b92f" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M20 12.5v13" fill="none" stroke="#f4b92f" stroke-width="2.4"/>
+          <path d="M8.5 31.5c1.9-1.7 3.8-1.7 5.75 0s3.85 1.7 5.75 0 3.8-1.7 5.75 0 3.85 1.7 5.75 0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand__name">StoryHarbour<span class="visually-hidden"> home</span></span>
+      </a>
+
+      <!-- Menu button: shown on small screens only. main.js updates aria-expanded. -->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <svg class="icon nav-toggle__icon--open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+        <svg class="icon nav-toggle__icon--close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
+        <span>Menu</span>
+      </button>
+
+      <!-- aria-current="page" marks the page the visitor is on -->
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Home</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="plans.html">Plans &amp; Pricing</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="features.html">How It Works</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="about.html">About</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="faq.html" aria-current="page">FAQ</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contact.html">Contact</a></li>
+          <li class="site-nav__item site-nav__item--cta"><a class="button button--small" href="contact.html#signup">Start free trial</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <header class="page-header">
+      <div class="container">
+        <h1>Frequently asked questions</h1>
+        <p class="page-header__lead">Quick answers about plans, reading, listening and your account.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <h2 class="visually-hidden" id="faq-title">Questions and answers</h2>
+
+        <!-- FAQ tools: search and "open all" (both run in main.js) -->
+        <div class="faq-tools">
+          <div class="field">
+            <label class="field__label" for="faq-search">Search the questions</label>
+            <input class="field__input" type="search" id="faq-search" autocomplete="off" aria-describedby="faq-status" data-faq-search>
+          </div>
+          <button class="button button--secondary" type="button" data-accordion-toggle-all>Open all answers</button>
+          <p class="faq-tools__status" id="faq-status" role="status" data-faq-status>Showing 10 of 10 questions.</p>
+        </div>
+
+        <!-- Accordion pattern (W3C ARIA Authoring Practices):
+             each question is a real <button> inside a heading.
+             aria-expanded says if the answer is open, aria-controls points to it.
+             Answers start closed with the "hidden" attribute. If JavaScript is
+             turned off, the stylesheet shows every answer instead.
+             PERSONALISE: questions and answers. -->
+        <div data-accordion>
+          <section class="faq-group" aria-labelledby="faq-group-plans" data-faq-group>
+            <h3 class="faq-group__title" id="faq-group-plans">Plans and billing</h3>
+            <div class="accordion">
+              <div class="accordion__item" data-accordion-item>
+                <h4 class="accordion__heading">
+                  <button class="accordion__trigger" type="button" id="faq-trial" aria-expanded="false" aria-controls="faq-trial-panel">
+                    <span>How does the 14-day free trial work?</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                  </button>
+                </h4>
+                <div class="accordion__panel" id="faq-trial-panel" hidden>
+                  <p>Choose any plan and use it free for 14 days. We send you an email three days before the trial ends. If you cancel before the end date, you pay nothing.</p>
+                </div>
+              </div>
+
+              <div class="accordion__item" data-accordion-item>
+                <h4 class="accordion__heading">
+                  <button class="accordion__trigger" type="button" id="faq-cancel" aria-expanded="false" aria-controls="faq-cancel-panel">
+                    <span>Can I cancel at any time?</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                  </button>
+                </h4>
+                <div class="accordion__panel" id="faq-cancel-panel" hidden>
+                  <p>Yes. You can cancel online in your account settings. You keep access until the end of the period you have paid for. There is no cancellation fee.</p>
+                </div>
+              </div>
+
+              <div class="accordion__item" data-accordion-item>
+                <h4 class="accordion__heading">
+                  <button class="accordion__trigger" type="button" id="faq-billing" aria-expanded="false" aria-controls="faq-billing-panel">
+                    <span>What is the difference between monthly and yearly billing?</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                  </button>
+                </h4>
+                <div class="accordion__panel" id="faq-billing-panel" hidden>
+                  <p>Monthly billing charges you once a month. Yearly billing charges you once a year and costs the same as ten months, so you get two months free.</p>
+                  <p>You can see both prices on the <a href="plans.html">Plans and pricing</a> page.</p>
+                </div>
+              </div>
+
+              <div class="accordion__item" data-accordion-item>
+                <h4 class="accordion__heading">
+                  <button class="accordion__trigger" type="button" id="faq-change" aria-expanded="false" aria-controls="faq-change-panel">
+                    <span>Can I change my plan later?</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                  </button>
+                </h4>
+                <div class="accordion__panel" id="faq-change-panel" hidden>
+                  <p>Yes. You can move up or down between plans at any time. The new price starts on your next billing date.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="faq-group" aria-labelledby="faq-group-reading" data-faq-group>
+            <h3 class="faq-group__title" id="faq-group-reading">Reading and listening</h3>
+            <div class="accordion">
+              <div class="accordion__item" data-accordion-item>
+                <h4 class="accordion__heading">
+                  <button class="accordion__trigger" type="button" id="faq-offline" aria-expanded="false" aria-controls="faq-offline-panel">
+                    <span>Do I need an internet connection?</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                  </button>
+                </h4>
+                <div class="accordion__panel" id="faq-offline-panel" hidden>
+                  <p>You need a connection to browse and download books. After a book is downloaded, you can read or listen offline. Your place updates the next time you are online.</p>
+                </div>
+              </div>
+
+              <div class="accordion__item" data-accordion-item>
+                <h4 class="accordion__heading">
+                  <button class="accordion__trigger" type="button" id="faq-devices" aria-expanded="false" aria-controls="faq-devices-panel">
+                    <span>Which devices can I use?</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                  </button>
+                </h4>
+                <div class="accordion__panel" id="faq-devices-panel" hidden>
+                  <p>StoryHarbour works on iPhone, iPad, Android phones and tablets, and in any modern browser on a computer. The number of devices you can use at the same time depends on your plan: one for Read, two for Read &amp; Listen and five for Family.</p>
+                </div>
+              </div>
+
+              <div class="accordion__item" data-accordion-item>
+                <h4 class="accordion__heading">
+                  <button class="accordion__trigger" type="button" id="faq-switch" aria-expanded="false" aria-controls="faq-switch-panel">
+                    <span>How do I switch between reading and listening?</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                  </button>
+                </h4>
+                <div class="accordion__panel" id="faq-switch-panel" hidden>
+                  <p>Open a book and tap the headphones button. The audiobook starts from the sentence you just read. Tap the book button to return to the page. This feature is part of the Read &amp; Listen and Family plans.</p>
+                </div>
+              </div>
+
+              <div class="accordion__item" data-accordion-item>
+                <h4 class="accordion__heading">
+                  <button class="accordion__trigger" type="button" id="faq-text" aria-expanded="false" aria-controls="faq-text-panel">
+                    <span>Can I change the text size and page colour?</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                  </button>
+                </h4>
+                <div class="accordion__panel" id="faq-text-panel" hidden>
+                  <p>Yes. Every plan includes five text sizes, three page colours (light, sepia and dark), a dyslexia-friendly font and wider line spacing. You can read more on the <a href="features.html">How it works</a> page.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="faq-group" aria-labelledby="faq-group-account" data-faq-group>
+            <h3 class="faq-group__title" id="faq-group-account">Account and family</h3>
+            <div class="accordion">
+              <div class="accordion__item" data-accordion-item>
+                <h4 class="accordion__heading">
+                  <button class="accordion__trigger" type="button" id="faq-family" aria-expanded="false" aria-controls="faq-family-panel">
+                    <span>How do family profiles work?</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                  </button>
+                </h4>
+                <div class="accordion__panel" id="faq-family-panel" hidden>
+                  <p>The Family plan has up to five profiles. Each person keeps their own books, bookmarks and settings. Kids profiles show only books made for children, and a parent can add a PIN and a daily time limit.</p>
+                </div>
+              </div>
+
+              <div class="accordion__item" data-accordion-item>
+                <h4 class="accordion__heading">
+                  <button class="accordion__trigger" type="button" id="faq-privacy" aria-expanded="false" aria-controls="faq-privacy-panel">
+                    <span>Is my personal information safe?</span>
+                    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+                  </button>
+                </h4>
+                <div class="accordion__panel" id="faq-privacy-panel" hidden>
+                  <p>We collect only what we need to run your membership, and we never sell it. Our <a href="privacy.html">privacy, terms and credits</a> page explains this in plain English.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <!-- Shown by main.js when a search finds nothing -->
+        <div class="alert mt-6" hidden data-faq-empty>
+          <h3 class="alert__title">No questions match your search</h3>
+          <p>Try a different word, such as &ldquo;cancel&rdquo; or &ldquo;offline&rdquo;, or <a href="contact.html#message">send us a message</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Still need help ===== -->
+    <section class="section section--blue" aria-labelledby="cta-title">
+      <div class="container cta-band__inner">
+        <div>
+          <h2 id="cta-title">Still have a question?</h2>
+          <p class="cta-band__text">Our Sydney support team replies within one business day.</p>
+        </div>
+        <div class="button-row">
+          <a class="button" href="contact.html#message">Send us a message</a>
+          <a class="button button--secondary" href="plans.html">See plans</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Site footer: identical on every page ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__about">
+          <p class="brand site-footer__brand">
+            <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+              <rect width="40" height="40" rx="9" fill="#123f85"/>
+              <path d="M20 12.5c-3-2.2-6.4-2.9-10-2.5v13c3.6-.4 7 .3 10 2.5 3-2.2 6.4-2.9 10-2.5V10c-3.6-.4-7 .3-10 2.5z" fill="none" stroke="#f4b92f" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="M20 12.5v13" fill="none" stroke="#f4b92f" stroke-width="2.4"/>
+              <path d="M8.5 31.5c1.9-1.7 3.8-1.7 5.75 0s3.85 1.7 5.75 0 3.8-1.7 5.75 0 3.85 1.7 5.75 0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand__name">StoryHarbour</span>
+          </p>
+          <!-- PERSONALISE: footer description -->
+          <p class="site-footer__blurb">Unlimited ebooks and audiobooks for one monthly price. Made in Sydney for readers and listeners across Australia.</p>
+        </div>
+
+        <nav aria-label="Explore">
+          <h2 class="site-footer__title">Explore</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html">Home</a></li>
+            <li><a class="site-footer__link" href="plans.html">Plans &amp; Pricing</a></li>
+            <li><a class="site-footer__link" href="features.html">How It Works</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Company">
+          <h2 class="site-footer__title">Company</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="about.html">About</a></li>
+            <li><a class="site-footer__link" href="faq.html">FAQ</a></li>
+            <li><a class="site-footer__link" href="privacy.html">Privacy, terms and credits</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="site-footer__title">Need help?</h2>
+          <!-- PERSONALISE: contact details (these are fictional) -->
+          <address>
+            <a class="site-footer__link" href="contact.html">Contact us</a><br>
+            <a class="site-footer__link" href="mailto:hello@storyharbour.example">hello@storyharbour.example</a><br>
+            <a class="site-footer__link" href="tel:+61255500142">(02) 5550 0142</a>
+          </address>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; <span data-year>2026</span> StoryHarbour. Prices are in Australian dollars and include GST.</p>
+        <!-- PERSONALISE: student details -->
+        <p>StoryHarbour is a fictional business. This website is a student project for ICT726 Web Development (Assessment 3) by Parth Pravin Kerai, student ID 20037757.</p>
+      </div>
+    </div>
+
+    <!-- Back to top: fixed to the corner of the screen. main.js shows it after
+         the visitor scrolls down. It sits inside the footer landmark so that
+         screen reader users can find it with the rest of the footer links. -->
+    <a class="back-to-top" href="#top" data-back-to-top>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20V5"/><path d="m5.5 11.5 6.5-6.5 6.5 6.5"/></svg>
+      <span class="visually-hidden">Back to top</span>
+    </a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- PERSONALISE: page title and description (shown in search results) -->
+  <title>About us | StoryHarbour</title>
+  <meta name="description" content="StoryHarbour is a small Sydney team that makes reading fit into busy days. Read our story, our values and meet the people behind the service.">
+  <meta name="author" content="Parth Pravin Kerai">
+  <meta name="theme-color" content="#123f85">
+
+  <!-- Icons: SVG for modern browsers, PNG fallback, and a touch icon for phones -->
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- One external stylesheet and one external script (loaded with defer) -->
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <!-- Skip link: lets keyboard users jump past the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Site header: identical on every page ===== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- PERSONALISE: brand name and logo -->
+      <a class="brand" href="index.html">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect width="40" height="40" rx="9" fill="#123f85"/>
+          <path d="M20 12.5c-3-2.2-6.4-2.9-10-2.5v13c3.6-.4 7 .3 10 2.5 3-2.2 6.4-2.9 10-2.5V10c-3.6-.4-7 .3-10 2.5z" fill="none" stroke="#f4b92f" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M20 12.5v13" fill="none" stroke="#f4b92f" stroke-width="2.4"/>
+          <path d="M8.5 31.5c1.9-1.7 3.8-1.7 5.75 0s3.85 1.7 5.75 0 3.8-1.7 5.75 0 3.85 1.7 5.75 0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand__name">StoryHarbour<span class="visually-hidden"> home</span></span>
+      </a>
+
+      <!-- Menu button: shown on small screens only. main.js updates aria-expanded. -->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <svg class="icon nav-toggle__icon--open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+        <svg class="icon nav-toggle__icon--close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
+        <span>Menu</span>
+      </button>
+
+      <!-- aria-current="page" marks the page the visitor is on -->
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Home</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="plans.html">Plans &amp; Pricing</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="features.html">How It Works</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="about.html" aria-current="page">About</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="faq.html">FAQ</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contact.html">Contact</a></li>
+          <li class="site-nav__item site-nav__item--cta"><a class="button button--small" href="contact.html#signup">Start free trial</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <header class="page-header">
+      <div class="container">
+        <h1>About StoryHarbour</h1>
+        <p class="page-header__lead">We are a small Sydney team that wants reading to fit into busy days.</p>
+      </div>
+    </header>
+
+    <!-- ===== Our story ===== -->
+    <section class="section" aria-labelledby="story-title">
+      <div class="container about-intro">
+        <!-- PERSONALISE: the business story (this story is fictional) -->
+        <div class="flow">
+          <h2 id="story-title">It started on a ferry</h2>
+          <p>In 2023 our founders, Amelia Tran and Josh Whitfield, shared the same morning ferry across Sydney Harbour. Half of the passengers were reading. The other half were wearing headphones.</p>
+          <p>They asked a simple question: why should a book make you choose? StoryHarbour is their answer. It is one membership that lets you read with your eyes or your ears, and move between the two whenever you like.</p>
+          <p>Today the team is still small, and still based near the harbour.</p>
+        </div>
+        <div>
+          <picture>
+            <source type="image/avif" srcset="images/about-harbour-480.avif 480w, images/about-harbour-800.avif 800w, images/about-harbour-1200.avif 1200w" sizes="(min-width: 1280px) 544px, (min-width: 769px) 45vw, 100vw">
+            <source type="image/webp" srcset="images/about-harbour-480.webp 480w, images/about-harbour-800.webp 800w, images/about-harbour-1200.webp 1200w" sizes="(min-width: 1280px) 544px, (min-width: 769px) 45vw, 100vw">
+            <img class="about-intro__image" src="images/about-harbour-800.jpg" srcset="images/about-harbour-480.jpg 480w, images/about-harbour-800.jpg 800w, images/about-harbour-1200.jpg 1200w" sizes="(min-width: 1280px) 544px, (min-width: 769px) 45vw, 100vw" width="1200" height="900" alt="Illustration of a blue and gold ferry crossing a calm harbour at sunrise, with low hills behind it." loading="lazy" decoding="async">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Numbers ===== -->
+    <section class="section section--blue" aria-labelledby="numbers-title">
+      <div class="container">
+        <h2 class="visually-hidden" id="numbers-title">StoryHarbour in numbers</h2>
+        <!-- PERSONALISE: business numbers (fictional) -->
+        <ul class="stats">
+          <li><span class="stats__value">40,000+</span><span class="stats__label">ebooks</span></li>
+          <li><span class="stats__value">12,000+</span><span class="stats__label">audiobooks</span></li>
+          <li><span class="stats__value">5</span><span class="stats__label">profiles on a Family plan</span></li>
+          <li><span class="stats__value">14</span><span class="stats__label">days free on every plan</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Timeline: an ordered list, because the years are a sequence ===== -->
+    <section class="section section--mist" aria-labelledby="timeline-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="timeline-title">Our journey so far</h2>
+        </div>
+        <ol class="timeline">
+          <li><span class="timeline__year">2023</span>The idea is born on the morning ferry. The first test version has 500 ebooks.</li>
+          <li><span class="timeline__year">2024</span>StoryHarbour opens to the public and welcomes its first 1,000 members.</li>
+          <li><span class="timeline__year">2025</span>Audiobooks and the Family plan are added.</li>
+          <li><span class="timeline__year">2026</span>Reading comfort settings are released, including a dyslexia-friendly font.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== Values ===== -->
+    <section class="section" aria-labelledby="values-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="values-title">What we care about</h2>
+        </div>
+        <div class="grid grid--3">
+          <div class="value-card">
+            <h3 class="value-card__title">Fair, clear prices</h3>
+            <p class="value-card__text">One price, shown up front. No lock-in contract and no fee to cancel.</p>
+          </div>
+          <div class="value-card">
+            <h3 class="value-card__title">Reading for everyone</h3>
+            <p class="value-card__text">Large text, audio and screen reader support are part of every plan, not an extra.</p>
+          </div>
+          <div class="value-card">
+            <h3 class="value-card__title">Respect for authors</h3>
+            <p class="value-card__text">Authors and narrators are paid each time a member enjoys their work.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Team ===== -->
+    <section class="section section--mist" aria-labelledby="team-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="team-title">Meet the team</h2>
+        </div>
+        <!-- PERSONALISE: team members (fictional). The circles show initials, so no photos are needed. -->
+        <ul class="team">
+          <li>
+            <span class="team__avatar" aria-hidden="true">AT</span>
+            <h3 class="team__name">Amelia Tran</h3>
+            <p class="team__role">Co-founder and CEO</p>
+          </li>
+          <li>
+            <span class="team__avatar team__avatar--gold" aria-hidden="true">JW</span>
+            <h3 class="team__name">Josh Whitfield</h3>
+            <p class="team__role">Co-founder, Product</p>
+          </li>
+          <li>
+            <span class="team__avatar" aria-hidden="true">NR</span>
+            <h3 class="team__name">Noor Rahimi</h3>
+            <p class="team__role">Head of Books</p>
+          </li>
+          <li>
+            <span class="team__avatar team__avatar--gold" aria-hidden="true">SO</span>
+            <h3 class="team__name">Sam Okoye</h3>
+            <p class="team__role">Member Support Lead</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Call to action ===== -->
+    <section class="section" aria-labelledby="cta-title">
+      <div class="container cta-band__inner">
+        <div>
+          <h2 id="cta-title">Want to know more?</h2>
+          <p class="section__intro">Ask us anything, or try StoryHarbour free for 14 days.</p>
+        </div>
+        <div class="button-row">
+          <a class="button" href="contact.html#signup">Start free trial</a>
+          <a class="button button--secondary" href="contact.html#message">Contact us</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Site footer: identical on every page ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__about">
+          <p class="brand site-footer__brand">
+            <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+              <rect width="40" height="40" rx="9" fill="#123f85"/>
+              <path d="M20 12.5c-3-2.2-6.4-2.9-10-2.5v13c3.6-.4 7 .3 10 2.5 3-2.2 6.4-2.9 10-2.5V10c-3.6-.4-7 .3-10 2.5z" fill="none" stroke="#f4b92f" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="M20 12.5v13" fill="none" stroke="#f4b92f" stroke-width="2.4"/>
+              <path d="M8.5 31.5c1.9-1.7 3.8-1.7 5.75 0s3.85 1.7 5.75 0 3.8-1.7 5.75 0 3.85 1.7 5.75 0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand__name">StoryHarbour</span>
+          </p>
+          <!-- PERSONALISE: footer description -->
+          <p class="site-footer__blurb">Unlimited ebooks and audiobooks for one monthly price. Made in Sydney for readers and listeners across Australia.</p>
+        </div>
+
+        <nav aria-label="Explore">
+          <h2 class="site-footer__title">Explore</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html">Home</a></li>
+            <li><a class="site-footer__link" href="plans.html">Plans &amp; Pricing</a></li>
+            <li><a class="site-footer__link" href="features.html">How It Works</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Company">
+          <h2 class="site-footer__title">Company</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="about.html">About</a></li>
+            <li><a class="site-footer__link" href="faq.html">FAQ</a></li>
+            <li><a class="site-footer__link" href="privacy.html">Privacy, terms and credits</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="site-footer__title">Need help?</h2>
+          <!-- PERSONALISE: contact details (these are fictional) -->
+          <address>
+            <a class="site-footer__link" href="contact.html">Contact us</a><br>
+            <a class="site-footer__link" href="mailto:hello@storyharbour.example">hello@storyharbour.example</a><br>
+            <a class="site-footer__link" href="tel:+61255500142">(02) 5550 0142</a>
+          </address>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; <span data-year>2026</span> StoryHarbour. Prices are in Australian dollars and include GST.</p>
+        <!-- PERSONALISE: student details -->
+        <p>StoryHarbour is a fictional business. This website is a student project for ICT726 Web Development (Assessment 3) by Parth Pravin Kerai, student ID 20037757.</p>
+      </div>
+    </div>
+
+    <!-- Back to top: fixed to the corner of the screen. main.js shows it after
+         the visitor scrolls down. It sits inside the footer landmark so that
+         screen reader users can find it with the rest of the footer links. -->
+    <a class="back-to-top" href="#top" data-back-to-top>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20V5"/><path d="m5.5 11.5 6.5-6.5 6.5 6.5"/></svg>
+      <span class="visually-hidden">Back to top</span>
+    </a>
+  </footer>
+</body>
+</html>

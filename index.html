@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- PERSONALISE: page title and description (shown in search results) -->
+  <title>StoryHarbour | Unlimited ebooks and audiobooks</title>
+  <meta name="description" content="StoryHarbour is an online subscription for unlimited ebooks and audiobooks. Plans start at $9.99 a month with a 14-day free trial. Cancel anytime.">
+  <meta name="author" content="Parth Pravin Kerai">
+  <meta name="theme-color" content="#123f85">
+
+  <!-- Icons: SVG for modern browsers, PNG fallback, and a touch icon for phones -->
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- One external stylesheet and one external script (loaded with defer) -->
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <!-- Skip link: lets keyboard users jump past the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Site header: identical on every page ===== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- PERSONALISE: brand name and logo -->
+      <a class="brand" href="index.html">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect width="40" height="40" rx="9" fill="#123f85"/>
+          <path d="M20 12.5c-3-2.2-6.4-2.9-10-2.5v13c3.6-.4 7 .3 10 2.5 3-2.2 6.4-2.9 10-2.5V10c-3.6-.4-7 .3-10 2.5z" fill="none" stroke="#f4b92f" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M20 12.5v13" fill="none" stroke="#f4b92f" stroke-width="2.4"/>
+          <path d="M8.5 31.5c1.9-1.7 3.8-1.7 5.75 0s3.85 1.7 5.75 0 3.8-1.7 5.75 0 3.85 1.7 5.75 0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand__name">StoryHarbour<span class="visually-hidden"> home</span></span>
+      </a>
+
+      <!-- Menu button: shown on small screens only. main.js updates aria-expanded. -->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <svg class="icon nav-toggle__icon--open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+        <svg class="icon nav-toggle__icon--close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
+        <span>Menu</span>
+      </button>
+
+      <!-- aria-current="page" marks the page the visitor is on -->
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html" aria-current="page">Home</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="plans.html">Plans &amp; Pricing</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="features.html">How It Works</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="about.html">About</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="faq.html">FAQ</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contact.html">Contact</a></li>
+          <li class="site-nav__item site-nav__item--cta"><a class="button button--small" href="contact.html#signup">Start free trial</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- ===== Hero: what the service is and the main call to action ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <!-- PERSONALISE: main headline and introduction -->
+          <h1 class="hero__title" id="hero-title"><span class="hero__line">Read on the train.</span> <span class="hero__line">Listen on the walk home.</span></h1>
+          <p class="hero__lead">StoryHarbour gives you unlimited ebooks and audiobooks for one monthly price. Switch between reading and listening, and never lose your place.</p>
+          <div class="button-row hero__actions">
+            <a class="button" href="contact.html#signup">Start 14-day free trial</a>
+            <a class="button button--secondary" href="plans.html">Compare plans</a>
+          </div>
+          <ul class="hero__trust">
+            <li class="hero__trust-item"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>14 days free</li>
+            <li class="hero__trust-item"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>Cancel anytime</li>
+            <li class="hero__trust-item"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>From $9.99 a month</li>
+          </ul>
+        </div>
+        <div class="hero__media">
+          <!-- Hero image: loaded straight away (not lazy) because it is at the top of the page.
+               PERSONALISE: replace with your own image. Keep width, height and alt text. -->
+          <picture>
+            <source type="image/avif" srcset="images/hero-480.avif 480w, images/hero-800.avif 800w, images/hero-1200.avif 1200w, images/hero-1600.avif 1600w" sizes="(min-width: 1280px) 490px, (min-width: 769px) 42vw, 100vw">
+            <source type="image/webp" srcset="images/hero-480.webp 480w, images/hero-800.webp 800w, images/hero-1200.webp 1200w, images/hero-1600.webp 1600w" sizes="(min-width: 1280px) 490px, (min-width: 769px) 42vw, 100vw">
+            <img class="hero__image" src="images/hero-800.jpg" srcset="images/hero-480.jpg 480w, images/hero-800.jpg 800w, images/hero-1200.jpg 1200w, images/hero-1600.jpg 1600w" sizes="(min-width: 1280px) 490px, (min-width: 769px) 42vw, 100vw" width="1600" height="1200" alt="A phone showing a book page in the StoryHarbour app. One sentence is highlighted in gold and continues past the phone as a sound wave. Three book covers sit behind the phone." fetchpriority="high">
+          </picture>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Benefits ===== -->
+    <section class="section section--mist" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="benefits-title">One membership, two ways to enjoy a book</h2>
+        </div>
+        <ul class="grid grid--4">
+          <li class="benefit">
+            <span class="benefit__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 6c-2-1.6-4.6-2.2-8-2v14c3.4-.2 6 .4 8 2 2-1.6 4.6-2.2 8-2V4c-3.4-.2-6 .4-8 2z"/><path d="M12 6v14"/></svg></span>
+            <h3 class="benefit__title">Unlimited ebooks</h3>
+            <p class="benefit__text">Read as many books as you like from a library of more than 40,000 titles.</p>
+          </li>
+          <li class="benefit">
+            <span class="benefit__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="2.5" y="14" width="4.5" height="6.5" rx="1.8"/><rect x="17" y="14" width="4.5" height="6.5" rx="1.8"/></svg></span>
+            <h3 class="benefit__title">Audiobooks</h3>
+            <p class="benefit__text">Add listening with the Read &amp; Listen plan and choose from 12,000 audiobooks.</p>
+          </li>
+          <li class="benefit">
+            <span class="benefit__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h14"/><path d="m14 4 4 4-4 4"/><path d="M20 16H6"/><path d="m10 12-4 4 4 4"/></svg></span>
+            <h3 class="benefit__title">Keep your place</h3>
+            <p class="benefit__text">Stop reading on page 142 and the audiobook starts from the same sentence.</p>
+          </li>
+          <li class="benefit">
+            <span class="benefit__icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/></svg></span>
+            <h3 class="benefit__title">Read offline</h3>
+            <p class="benefit__text">Download books before a flight or a train tunnel. No signal needed.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Popular books: images below the fold are lazy-loaded ===== -->
+    <section class="section" aria-labelledby="popular-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="popular-title">Popular with members this month</h2>
+          <p class="section__intro">Every title below is included in your plan.</p>
+        </div>
+        <!-- PERSONALISE: book titles and cover images (these books are fictional) -->
+        <ul class="covers">
+          <li class="cover">
+            <picture>
+              <source type="image/avif" srcset="images/covers/cover-1-200.avif 200w, images/covers/cover-1-400.avif 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+              <source type="image/webp" srcset="images/covers/cover-1-200.webp 200w, images/covers/cover-1-400.webp 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+              <img class="cover__image" src="images/covers/cover-1-200.jpg" srcset="images/covers/cover-1-200.jpg 200w, images/covers/cover-1-400.jpg 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw" width="400" height="600" alt="Book cover of The Tide Keeper: a gold lighthouse beam over dark blue waves." loading="lazy" decoding="async">
+            </picture>
+            <h3 class="cover__title">The Tide Keeper</h3>
+            <p class="cover__meta">Mara Ellison<br>Ebook and audiobook</p>
+          </li>
+          <li class="cover">
+            <picture>
+              <source type="image/avif" srcset="images/covers/cover-2-200.avif 200w, images/covers/cover-2-400.avif 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+              <source type="image/webp" srcset="images/covers/cover-2-200.webp 200w, images/covers/cover-2-400.webp 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+              <img class="cover__image" src="images/covers/cover-2-200.jpg" srcset="images/covers/cover-2-200.jpg 200w, images/covers/cover-2-400.jpg 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw" width="400" height="600" alt="Book cover of Nine Ferries to Morning: nine small boats in a row under a rising sun." loading="lazy" decoding="async">
+            </picture>
+            <h3 class="cover__title">Nine Ferries to Morning</h3>
+            <p class="cover__meta">Dev Okafor<br>Ebook and audiobook</p>
+          </li>
+          <li class="cover">
+            <picture>
+              <source type="image/avif" srcset="images/covers/cover-3-200.avif 200w, images/covers/cover-3-400.avif 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+              <source type="image/webp" srcset="images/covers/cover-3-200.webp 200w, images/covers/cover-3-400.webp 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+              <img class="cover__image" src="images/covers/cover-3-200.jpg" srcset="images/covers/cover-3-200.jpg 200w, images/covers/cover-3-400.jpg 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw" width="400" height="600" alt="Book cover of A Quiet Kind of Brave: a single small figure under a large pale circle." loading="lazy" decoding="async">
+            </picture>
+            <h3 class="cover__title">A Quiet Kind of Brave</h3>
+            <p class="cover__meta">Lena Whitlock<br>Ebook</p>
+          </li>
+          <li class="cover">
+            <picture>
+              <source type="image/avif" srcset="images/covers/cover-4-200.avif 200w, images/covers/cover-4-400.avif 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+              <source type="image/webp" srcset="images/covers/cover-4-200.webp 200w, images/covers/cover-4-400.webp 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+              <img class="cover__image" src="images/covers/cover-4-200.jpg" srcset="images/covers/cover-4-200.jpg 200w, images/covers/cover-4-400.jpg 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw" width="400" height="600" alt="Book cover of The Mapmaker of Wattle Creek: curved map contour lines with a gold route." loading="lazy" decoding="async">
+            </picture>
+            <h3 class="cover__title">The Mapmaker of Wattle Creek</h3>
+            <p class="cover__meta">J. R. Halloran<br>Ebook and audiobook</p>
+          </li>
+          <li class="cover">
+            <picture>
+              <source type="image/avif" srcset="images/covers/cover-5-200.avif 200w, images/covers/cover-5-400.avif 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+              <source type="image/webp" srcset="images/covers/cover-5-200.webp 200w, images/covers/cover-5-400.webp 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+              <img class="cover__image" src="images/covers/cover-5-200.jpg" srcset="images/covers/cover-5-200.jpg 200w, images/covers/cover-5-400.jpg 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw" width="400" height="600" alt="Book cover of Small Hours, Big Sky: a field of stars above a low horizon." loading="lazy" decoding="async">
+            </picture>
+            <h3 class="cover__title">Small Hours, Big Sky</h3>
+            <p class="cover__meta">Priya Nair<br>Audiobook</p>
+          </li>
+          <li class="cover">
+            <picture>
+              <source type="image/avif" srcset="images/covers/cover-6-200.avif 200w, images/covers/cover-6-400.avif 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+              <source type="image/webp" srcset="images/covers/cover-6-200.webp 200w, images/covers/cover-6-400.webp 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+              <img class="cover__image" src="images/covers/cover-6-200.jpg" srcset="images/covers/cover-6-200.jpg 200w, images/covers/cover-6-400.jpg 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw" width="400" height="600" alt="Book cover of How Octopuses Dream: eight curling arms drawn as simple gold lines." loading="lazy" decoding="async">
+            </picture>
+            <h3 class="cover__title">How Octopuses Dream</h3>
+            <p class="cover__meta">Dr Tomás Reyes<br>Ebook and audiobook</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Promotional video =====
+         Two formats: the browser plays the first one it supports (WebM is smaller, MP4 is the fallback).
+         preload="metadata" downloads only the first details, not the whole file.
+         There is no autoplay. A captions track and a transcript are provided. -->
+    <section class="section section--tint" aria-labelledby="video-title">
+      <div class="container container--narrow">
+        <div class="section__header">
+          <h2 id="video-title">See StoryHarbour in 20 seconds</h2>
+        </div>
+        <figure class="video">
+          <!-- PERSONALISE: replace the video, poster and captions with your own if you record one -->
+          <video class="video__player" controls preload="metadata" playsinline width="1280" height="720" poster="images/promo-poster.jpg">
+            <source src="media/storyharbour-promo.webm" type="video/webm">
+            <source src="media/storyharbour-promo.mp4" type="video/mp4">
+            <track kind="captions" src="media/storyharbour-promo.en.vtt" srclang="en" label="English">
+            <p>Your browser cannot play this video. <a href="media/storyharbour-promo.mp4">Download the video (MP4, 20 seconds)</a>.</p>
+          </video>
+          <figcaption class="video__caption">This video has no sound. Captions are available in the player, and the full transcript is below.</figcaption>
+        </figure>
+        <details class="transcript">
+          <summary class="transcript__summary">Read the video transcript</summary>
+          <div class="transcript__body flow">
+            <p>The StoryHarbour logo appears on a dark blue background with the words &ldquo;Stories for every part of your day&rdquo;.</p>
+            <p>Six book covers slide in. Text reads: &ldquo;Read unlimited ebooks&rdquo;.</p>
+            <p>A sound wave moves across the screen. Text reads: &ldquo;Listen to thousands of audiobooks&rdquo;.</p>
+            <p>A line of book text turns into a sound wave. Text reads: &ldquo;Switch any time. Keep your place&rdquo;.</p>
+            <p>The final screen reads: &ldquo;Plans from $9.99 a month. 14 days free. Cancel anytime.&rdquo;</p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== Plan teaser ===== -->
+    <section class="section" aria-labelledby="teaser-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="teaser-title">Plans from $9.99 a month</h2>
+          <p class="section__intro">Every plan starts with a 14-day free trial.</p>
+        </div>
+        <!-- PERSONALISE: plan names and prices (also change them in plans.html and contact.html) -->
+        <ul class="teaser">
+          <li class="teaser__row">
+            <h3 class="teaser__name">Read</h3>
+            <p class="teaser__price">$9.99 <span class="teaser__price-note">a month</span></p>
+            <p class="teaser__text">Unlimited ebooks for one person.</p>
+          </li>
+          <li class="teaser__row">
+            <h3 class="teaser__name">Read &amp; Listen</h3>
+            <p class="teaser__price">$14.99 <span class="teaser__price-note">a month</span></p>
+            <p class="teaser__text">Unlimited ebooks and audiobooks. Our most popular plan.</p>
+          </li>
+          <li class="teaser__row">
+            <h3 class="teaser__name">Family</h3>
+            <p class="teaser__price">$22.99 <span class="teaser__price-note">a month</span></p>
+            <p class="teaser__text">Everything in Read &amp; Listen for up to five people.</p>
+          </li>
+        </ul>
+        <p class="mt-6"><a class="button button--secondary" href="plans.html">See all plan features</a></p>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials (trust signals) ===== -->
+    <section class="section section--mist" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="reviews-title">What members say</h2>
+        </div>
+        <!-- PERSONALISE: testimonials (these members are fictional) -->
+        <div class="grid grid--3">
+          <figure class="testimonial">
+            <p class="testimonial__stars">
+              <span class="visually-hidden">Rated 5 out of 5 stars</span>
+              <svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg>
+            </p>
+            <blockquote class="testimonial__quote">
+              <p>I read on the ferry and listen while I cook. It always knows where I stopped.</p>
+            </blockquote>
+            <figcaption class="testimonial__author">
+              <span class="testimonial__name">Hannah Liu</span>
+              Member since 2024, Manly
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <p class="testimonial__stars">
+              <span class="visually-hidden">Rated 5 out of 5 stars</span>
+              <svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg>
+            </p>
+            <blockquote class="testimonial__quote">
+              <p>The large text and dark mode mean I can read at night without sore eyes.</p>
+            </blockquote>
+            <figcaption class="testimonial__author">
+              <span class="testimonial__name">George Papadakis</span>
+              Member since 2025, Parramatta
+            </figcaption>
+          </figure>
+          <figure class="testimonial">
+            <p class="testimonial__stars">
+              <span class="visually-hidden">Rated 5 out of 5 stars</span>
+              <svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg><svg class="icon icon--filled icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 16.9l-5.4 2.9 1.1-6.1L3.2 9.4l6.1-.8z"/></svg>
+            </p>
+            <blockquote class="testimonial__quote">
+              <p>One Family plan covers the five of us. The kids only see books made for them.</p>
+            </blockquote>
+            <figcaption class="testimonial__author">
+              <span class="testimonial__name">Aisha Rahman</span>
+              Member since 2025, Newcastle
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Final call to action ===== -->
+    <section class="section section--blue" aria-labelledby="cta-title">
+      <div class="container cta-band__inner">
+        <div>
+          <h2 id="cta-title">Start your first book tonight</h2>
+          <p class="cta-band__text">Try any plan free for 14 days. Cancel online at any time.</p>
+        </div>
+        <div class="button-row">
+          <a class="button" href="contact.html#signup">Start free trial</a>
+          <a class="button button--secondary" href="faq.html">Read the FAQ</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Site footer: identical on every page ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__about">
+          <p class="brand site-footer__brand">
+            <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+              <rect width="40" height="40" rx="9" fill="#123f85"/>
+              <path d="M20 12.5c-3-2.2-6.4-2.9-10-2.5v13c3.6-.4 7 .3 10 2.5 3-2.2 6.4-2.9 10-2.5V10c-3.6-.4-7 .3-10 2.5z" fill="none" stroke="#f4b92f" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="M20 12.5v13" fill="none" stroke="#f4b92f" stroke-width="2.4"/>
+              <path d="M8.5 31.5c1.9-1.7 3.8-1.7 5.75 0s3.85 1.7 5.75 0 3.8-1.7 5.75 0 3.85 1.7 5.75 0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand__name">StoryHarbour</span>
+          </p>
+          <!-- PERSONALISE: footer description -->
+          <p class="site-footer__blurb">Unlimited ebooks and audiobooks for one monthly price. Made in Sydney for readers and listeners across Australia.</p>
+        </div>
+
+        <nav aria-label="Explore">
+          <h2 class="site-footer__title">Explore</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html">Home</a></li>
+            <li><a class="site-footer__link" href="plans.html">Plans &amp; Pricing</a></li>
+            <li><a class="site-footer__link" href="features.html">How It Works</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Company">
+          <h2 class="site-footer__title">Company</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="about.html">About</a></li>
+            <li><a class="site-footer__link" href="faq.html">FAQ</a></li>
+            <li><a class="site-footer__link" href="privacy.html">Privacy, terms and credits</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="site-footer__title">Need help?</h2>
+          <!-- PERSONALISE: contact details (these are fictional) -->
+          <address>
+            <a class="site-footer__link" href="contact.html">Contact us</a><br>
+            <a class="site-footer__link" href="mailto:hello@storyharbour.example">hello@storyharbour.example</a><br>
+            <a class="site-footer__link" href="tel:+61255500142">(02) 5550 0142</a>
+          </address>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; <span data-year>2026</span> StoryHarbour. Prices are in Australian dollars and include GST.</p>
+        <!-- PERSONALISE: student details -->
+        <p>StoryHarbour is a fictional business. This website is a student project for ICT726 Web Development (Assessment 3) by Parth Pravin Kerai, student ID 20037757.</p>
+      </div>
+    </div>
+
+    <!-- Back to top: fixed to the corner of the screen. main.js shows it after
+         the visitor scrolls down. It sits inside the footer landmark so that
+         screen reader users can find it with the rest of the footer links. -->
+    <a class="back-to-top" href="#top" data-back-to-top>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20V5"/><path d="m5.5 11.5 6.5-6.5 6.5 6.5"/></svg>
+      <span class="visually-hidden">Back to top</span>
+    </a>
+  </footer>
+</body>
+</html>
