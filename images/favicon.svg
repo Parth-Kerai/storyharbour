@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <title>StoryHarbour</title>
+  <rect width="40" height="40" rx="9" fill="#123f85"/>
+  <path d="M20 12.5c-3-2.2-6.4-2.9-10-2.5v13c3.6-.4 7 .3 10 2.5 3-2.2 6.4-2.9 10-2.5V10c-3.6-.4-7 .3-10 2.5z" fill="none" stroke="#f4b92f" stroke-width="2.4" stroke-linejoin="round"/>
+  <path d="M20 12.5v13" fill="none" stroke="#f4b92f" stroke-width="2.4"/>
+  <path d="M8.5 31.5c1.9-1.7 3.8-1.7 5.75 0s3.85 1.7 5.75 0 3.8-1.7 5.75 0 3.85 1.7 5.75 0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+</svg>
