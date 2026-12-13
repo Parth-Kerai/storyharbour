@@ -22,6 +22,7 @@
  *  8. Message character counter
  *  9. Back-to-top link
  * 10. Footer year
+ * 11. Gallery lightbox (media page)
  */
 (function () {
   'use strict';
@@ -630,6 +631,89 @@
   }
 
   /* ------------------------------------------------------------------------
+     11. Gallery lightbox (media page)
+     Each thumbnail is a link to its large image. The script opens that image
+     in a <dialog> instead, with Previous and Next buttons and arrow keys.
+     showModal() keeps keyboard focus inside the dialog, Escape closes it,
+     and focus goes back to the thumbnail that opened it.
+     ------------------------------------------------------------------------ */
+  function initLightbox() {
+    var dialog = document.querySelector('[data-lightbox]');
+    if (!dialog || typeof dialog.showModal !== 'function') {
+      return;   // old browsers simply follow the link to the large image
+    }
+    // Each gallery (app pictures, book covers) is its own set for Previous and Next.
+    var links = [];
+    var img = dialog.querySelector('[data-lightbox-img]');
+    var avif = dialog.querySelector('[data-lightbox-avif]');
+    var webp = dialog.querySelector('[data-lightbox-webp]');
+    var caption = dialog.querySelector('[data-lightbox-caption]');
+    var count = dialog.querySelector('[data-lightbox-count]');
+    var current = 0;
+    var opener = null;
+
+    function show(index) {
+      current = (index + links.length) % links.length;
+      var link = links[current];
+      var base = link.dataset.large;
+      avif.srcset = base + '.avif';
+      webp.srcset = base + '.webp';
+      img.src = base + '.jpg';
+      var thumb = link.querySelector('img');
+      img.alt = thumb.alt;
+      img.setAttribute('width', thumb.getAttribute('width'));   // keeps the right shape (covers are tall)
+      img.setAttribute('height', thumb.getAttribute('height'));
+      caption.textContent = link.dataset.caption;
+      count.textContent = 'Picture ' + (current + 1) + ' of ' + links.length;
+    }
+
+    document.querySelectorAll('[data-gallery]').forEach(function (gallery) {
+      var set = Array.from(gallery.querySelectorAll('.gallery__link'));
+      set.forEach(function (link, index) {
+        link.addEventListener('click', function (event) {
+          event.preventDefault();
+          links = set;
+          opener = link;
+          show(index);
+          dialog.showModal();
+          dialog.querySelector('[data-lightbox-close]').focus();
+        });
+      });
+    });
+
+    dialog.querySelector('[data-lightbox-prev]').addEventListener('click', function () {
+      show(current - 1);
+    });
+    dialog.querySelector('[data-lightbox-next]').addEventListener('click', function () {
+      show(current + 1);
+    });
+    dialog.querySelector('[data-lightbox-close]').addEventListener('click', function () {
+      dialog.close();
+    });
+
+    dialog.addEventListener('keydown', function (event) {
+      if (event.key === 'ArrowRight') {
+        show(current + 1);
+      } else if (event.key === 'ArrowLeft') {
+        show(current - 1);
+      }
+    });
+
+    // A click on the dark backdrop (outside the picture) also closes it.
+    dialog.addEventListener('click', function (event) {
+      if (event.target === dialog) {
+        dialog.close();
+      }
+    });
+
+    dialog.addEventListener('close', function () {
+      if (opener) {
+        opener.focus();
+      }
+    });
+  }
+
+  /* ------------------------------------------------------------------------
      Start everything
      ------------------------------------------------------------------------ */
   function init() {
@@ -643,6 +727,7 @@
     initCharacterCount();
     initBackToTop();
     initYear();
+    initLightbox();
   }
 
   init();
