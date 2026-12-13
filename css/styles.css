@@ -1568,6 +1568,167 @@ main:focus {
   color: var(--color-ink-soft);
 }
 
+/* ---- Social media links ---- */
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+}
+
+.social__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: 2.75rem;
+  font-weight: 700;
+}
+
+.social--footer {
+  margin-top: var(--space-3);
+  gap: 0 var(--space-4);
+}
+
+.site-footer .social__link {
+  color: var(--color-white);
+}
+
+.form-panel__subtitle {
+  margin-top: var(--space-6);
+  margin-bottom: var(--space-2);
+  font-family: var(--font-body);
+  font-size: var(--text-lead);
+  letter-spacing: 0;
+}
+
+/* ---- Gallery (media page) ---- */
+.gallery {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.gallery--covers {
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-5) var(--space-4);
+}
+
+.gallery__link {
+  display: block;
+  color: var(--color-ink);
+  text-decoration: none;
+  border-radius: var(--radius-medium);
+}
+
+.gallery__thumb {
+  width: 100%;
+  border-radius: var(--radius-medium);
+  box-shadow: var(--shadow-raised);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.gallery__link:hover .gallery__thumb,
+.gallery__link:focus-visible .gallery__thumb {
+  transform: scale(1.03);
+}
+
+.gallery__caption {
+  display: block;
+  margin-top: var(--space-3);
+  font-weight: 700;
+}
+
+.gallery__link:hover .gallery__caption {
+  text-decoration: underline;
+}
+
+/* The lightbox uses the native <dialog> element: it traps focus, closes
+   with Escape and returns focus to the thumbnail by itself. */
+.lightbox {
+  margin: auto;          /* centres the dialog (the reset above sets margin to 0) */
+  width: min(64rem, 100vw - 2rem);
+  max-height: calc(100vh - 2rem);
+  padding: 0;
+  overflow: auto;
+  color: var(--color-white);
+  background-color: var(--color-blue-900);
+  border: 0;
+  border-radius: var(--radius-medium);
+}
+
+.lightbox::backdrop {
+  background-color: rgb(11 35 72 / 0.85);
+}
+
+.lightbox__inner {
+  position: relative;
+  padding: var(--space-4);
+}
+
+.lightbox__image {
+  width: 100%;
+  max-height: calc(100vh - 11rem);
+  object-fit: contain;
+  border-radius: var(--radius-small);
+}
+
+.lightbox__close {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  color: var(--color-ink);
+  background-color: var(--color-gold-500);
+  border: 2px solid var(--color-ink);
+  border-radius: 50%;
+}
+
+.lightbox__bar {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: var(--space-1) var(--space-3);
+  align-items: center;
+  margin-top: var(--space-3);
+}
+
+.lightbox__caption {
+  font-weight: 700;
+}
+
+.lightbox__count {
+  grid-column: 2;
+  grid-row: 2;
+  font-size: var(--text-small);
+  color: var(--color-sky);
+}
+
+.lightbox__nav {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  grid-row: 1 / span 2;
+  color: var(--color-ink);
+  background-color: var(--color-white);
+  border: 2px solid var(--color-white);
+  border-radius: 50%;
+}
+
+.lightbox__nav .icon {
+  transform: rotate(90deg);
+}
+
+.lightbox__nav--next .icon {
+  transform: rotate(-90deg);
+}
+
+.lightbox__nav:hover,
+.lightbox__close:hover {
+  background-color: var(--color-gold-600);
+}
+
 /* ---- 404 page ---- */
 .not-found {
   text-align: left;
@@ -1764,6 +1925,14 @@ main:focus {
     grid-template-columns: repeat(3, 1fr);
   }
 
+  .gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery--covers {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
   .form__row {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1842,10 +2011,15 @@ main:focus {
     gap: var(--space-1);
   }
 
+  .site-nav__list {
+    gap: 0;
+  }
+
   .site-nav__link {
     min-height: 2.75rem;
-    padding: var(--space-2) 0.625rem;
-    font-size: 0.9375rem;
+    padding: var(--space-2) 0.5rem;
+    font-size: 0.875rem;
+    white-space: nowrap;
     border-bottom: 3px solid transparent;
   }
 
@@ -1886,6 +2060,14 @@ main:focus {
   }
 
   .covers {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .gallery {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .gallery--covers {
     grid-template-columns: repeat(6, 1fr);
   }
 
@@ -1970,6 +2152,11 @@ main:focus {
 @media screen and (min-width: 1024px) {
   .site-nav__item--cta {
     display: block;
+  }
+
+  .site-nav__link {
+    padding-inline: 0.625rem;
+    font-size: 0.9375rem;
   }
 }
 
@@ -2083,7 +2270,8 @@ main:focus {
   .video,
   .button,
   .faq-tools,
-  .compare__controls {
+  .compare__controls,
+  .lightbox {
     display: none !important;
   }
 
