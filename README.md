@@ -8,7 +8,8 @@ StoryHarbour is a **fictional** online subscription service for ebooks and audio
 The site is built with plain HTML, CSS and JavaScript. It has no frameworks, no build
 step and no server-side code, so it can be hosted on any static host.
 
-Live website: the address is given in the report and in the Moodle submission.
+Live website: https://parth-kerai.github.io/storyharbour/
+Source code: https://github.com/Parth-Kerai/storyharbour
 
 ---
 
@@ -20,6 +21,7 @@ storyharbour-website/
 ├── plans.html        Plans & Pricing (pricing toggle, comparison table)
 ├── features.html     How It Works
 ├── about.html        About
+├── gallery.html      Gallery (media page with a lightbox)
 ├── faq.html          FAQ (accordion and search)
 ├── contact.html      Contact / Sign-up (two validated forms)
 ├── privacy.html      Privacy, terms, accessibility statement and credits
@@ -117,7 +119,7 @@ static site with HTTPS. The site needs no changes for that.
 Run these checks on the **live** address and record the results in the report.
 
 **Links and pages**
-- [ ] All six navigation links, the logo and the footer links open the right page.
+- [ ] All seven navigation links, the logo and the footer links open the right page.
 - [ ] The current page is highlighted in the navigation on every page.
 - [ ] Each "Choose plan" button opens the sign-up form with that plan selected.
 - [ ] A wrong address shows the custom 404 page.
@@ -130,6 +132,7 @@ Run these checks on the **live** address and record the results in the report.
 - [ ] FAQ questions open and close; search and "Open all answers" work.
 - [ ] Both forms show errors when empty and a success message when filled in correctly.
 - [ ] The back-to-top button appears after scrolling and returns to the top.
+- [ ] On the Gallery page, each thumbnail opens a larger picture; Previous, Next, arrow keys and Escape work.
 
 **Media**
 - [ ] All images load, with no broken-image icons.
@@ -153,19 +156,19 @@ Run these checks on the **live** address and record the results in the report.
 
 ## 6. Test record
 
-Checks run on a **local copy** on 11 December 2026, before hosting, with the help of
+Checks run on a **local copy** on 11 and 13 December 2026, with the help of
 an AI assistant (see the AI Use and Customization section of the report). Repeat the
 checks in section 5 on the live site.
 
 | Check | Tool | Local result |
 |---|---|---|
-| HTML (8 pages) | Nu Html Checker 26.11.28 (the engine behind validator.w3.org) | 0 errors, 0 warnings |
+| HTML (9 pages) | Nu Html Checker 26.11.28 (the engine behind validator.w3.org) | 0 errors, 0 warnings |
 | CSS | Nu Html Checker 26.11.28 | 0 errors, 0 warnings |
-| Accessibility (8 pages, 375px and 1280px wide) | axe-core 4.14.1, WCAG 2.2 A and AA rules | 0 violations |
+| Accessibility (9 pages, 375px and 1280px wide) | axe-core 4.14.1, WCAG 2.2 A and AA rules | 0 violations |
 | Accessibility, best practices, SEO (Home, Plans, Contact) | Lighthouse 13.7.0, mobile | 100 on all three pages |
 | Performance (Home, Plans, Contact) | Lighthouse 13.7.0, mobile | 90 to 100 across runs |
 | Layout at 13 widths from 320px to 1920px | Automated browser test (Chromium) | No sideways scrolling |
-| Links, images, forms, menu, toggle, FAQ, keyboard focus | Automated browser test (Chromium) | All checks passed |
+| Links, images, forms, menu, toggle, FAQ, gallery lightbox, keyboard focus | Automated browser test (Chromium) | All checks passed |
 | Menu and sign-up form with the keyboard only | Automated browser test (Chromium) | Passed |
 
 Automated tools cannot find every accessibility problem. A test with real screen
@@ -185,13 +188,15 @@ reader users has not been done.
 
 ---
 
-## 8. Assumed Business Specification
+## 8. Website plan
 
-The official business specification for the topic "Online Subscription Service" was
-not available on Moodle. This specification was written in its place and the website
-was built to meet every item in it. It is based on the Assessment 3 brief, the unit
-lectures and a study of four real subscription websites (Spotify, Netflix, Audible
-and HelloFresh).
+The website follows the official ICT726 Assessment 3 specification (home page,
+contact page with a validated form and social links, at least three more pages, a
+media page with thumbnails that open larger, header, navigation, footer, external CSS,
+CSS3 effects, responsive design, accessibility and hosting). The plan below adds the
+business details for the topic "Online Subscription Service". It is based on the
+specification, the unit lectures and a study of four real subscription websites
+(Spotify, Netflix, Audible and HelloFresh).
 
 **Business**
 
@@ -219,8 +224,9 @@ and HelloFresh).
 | Plans & Pricing (`plans.html`) | Show three plans with monthly and yearly prices and a comparison table. |
 | How It Works (`features.html`) | Explain the three sign-up steps and the main features. |
 | About (`about.html`) | Tell the business story, values and team. |
+| Gallery (`gallery.html`) | Media page: photos and the video, with thumbnails that open a larger view. |
 | FAQ (`faq.html`) | Answer common questions about plans, reading and accounts. |
-| Contact / Sign-up (`contact.html`) | Free-trial sign-up form, contact form and contact details. |
+| Contact / Sign-up (`contact.html`) | Free-trial sign-up form, contact form, contact details and social media links. |
 | Privacy, terms and credits (`privacy.html`) | Explain data use, state that the business is fictional, and credit fonts and media. |
 | 404 (`404.html`) | Help visitors who follow a broken link get back to the site. |
 
@@ -240,6 +246,9 @@ and HelloFresh).
    success messages.
 8. Member testimonials and trust signals (14-day free trial, cancel anytime).
 9. A back-to-top link and a custom 404 page.
+10. A media page whose thumbnails open a larger picture in a lightbox, with Previous,
+    Next and Close buttons and keyboard support.
+11. Social media links on the contact page and in the footer.
 
 **Rich media**
 

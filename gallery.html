@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- PERSONALISE: page title and description (shown in search results) -->
+  <title>Gallery | StoryHarbour</title>
+  <meta name="description" content="See StoryHarbour in pictures and video. Select any picture to see a larger version: the reading app, offline downloads, family profiles and popular book covers.">
+  <meta name="author" content="Parth Pravin Kerai">
+  <meta name="theme-color" content="#123f85">
+
+  <!-- Icons: SVG for modern browsers, PNG fallback, and a touch icon for phones -->
+  <link rel="icon" href="images/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- One external stylesheet and one external script (loaded with defer) -->
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body id="top">
+  <!-- Skip link: lets keyboard users jump past the navigation -->
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== Site header: identical on every page ===== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <!-- PERSONALISE: brand name and logo -->
+      <a class="brand" href="index.html">
+        <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+          <rect width="40" height="40" rx="9" fill="#123f85"/>
+          <path d="M20 12.5c-3-2.2-6.4-2.9-10-2.5v13c3.6-.4 7 .3 10 2.5 3-2.2 6.4-2.9 10-2.5V10c-3.6-.4-7 .3-10 2.5z" fill="none" stroke="#f4b92f" stroke-width="2.4" stroke-linejoin="round"/>
+          <path d="M20 12.5v13" fill="none" stroke="#f4b92f" stroke-width="2.4"/>
+          <path d="M8.5 31.5c1.9-1.7 3.8-1.7 5.75 0s3.85 1.7 5.75 0 3.8-1.7 5.75 0 3.85 1.7 5.75 0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+        </svg>
+        <span class="brand__name">StoryHarbour<span class="visually-hidden"> home</span></span>
+      </a>
+
+      <!-- Menu button: shown on small screens only. main.js updates aria-expanded. -->
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <svg class="icon nav-toggle__icon--open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+        <svg class="icon nav-toggle__icon--close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
+        <span>Menu</span>
+      </button>
+
+      <!-- aria-current="page" marks the page the visitor is on -->
+      <nav class="site-nav" id="site-nav" aria-label="Main" data-nav>
+        <ul class="site-nav__list">
+          <li class="site-nav__item"><a class="site-nav__link" href="index.html">Home</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="plans.html">Plans &amp; Pricing</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="features.html">How It Works</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="about.html">About</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="gallery.html" aria-current="page">Gallery</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="faq.html">FAQ</a></li>
+          <li class="site-nav__item"><a class="site-nav__link" href="contact.html">Contact</a></li>
+          <li class="site-nav__item site-nav__item--cta"><a class="button button--small" href="contact.html#signup">Start free trial</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <header class="page-header">
+      <div class="container">
+        <h1>Gallery</h1>
+        <p class="page-header__lead">See StoryHarbour in pictures and video. Select any picture to see a larger version.</p>
+      </div>
+    </header>
+
+    <!-- ===== Photo gallery =====
+         Each thumbnail is a normal link to the large image, so it still works
+         without JavaScript. main.js turns the links into a lightbox: the large
+         picture opens in a <dialog>, with Previous, Next and Close buttons,
+         arrow-key support and Escape to close.
+         PERSONALISE: pictures and captions. -->
+    <section class="section" aria-labelledby="app-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="app-title">Inside the app</h2>
+        </div>
+        <ul class="gallery" data-gallery>
+          <li class="gallery__item">
+            <a class="gallery__link" href="images/hero-1600.jpg" data-large="images/hero-1600" data-caption="Reading and listening: one sentence carries on as an audiobook.">
+              <picture>
+                <source type="image/avif" srcset="images/hero-480.avif 480w, images/hero-800.avif 800w, images/hero-1200.avif 1200w, images/hero-1600.avif 1600w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw">
+                <source type="image/webp" srcset="images/hero-480.webp 480w, images/hero-800.webp 800w, images/hero-1200.webp 1200w, images/hero-1600.webp 1600w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw">
+                <img class="gallery__thumb" src="images/hero-800.jpg" srcset="images/hero-480.jpg 480w, images/hero-800.jpg 800w, images/hero-1200.jpg 1200w, images/hero-1600.jpg 1600w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw" width="1600" height="1200" alt="A phone showing a book page with one sentence highlighted in gold and continuing as a sound wave." loading="lazy" decoding="async">
+              </picture>
+              <span class="gallery__caption">Reading and listening</span>
+            </a>
+          </li>
+          <li class="gallery__item">
+            <a class="gallery__link" href="images/feature-sync-1200.jpg" data-large="images/feature-sync-1200" data-caption="Switch between the book and the audiobook without losing your place.">
+              <picture>
+                <source type="image/avif" srcset="images/feature-sync-480.avif 480w, images/feature-sync-800.avif 800w, images/feature-sync-1200.avif 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw">
+                <source type="image/webp" srcset="images/feature-sync-480.webp 480w, images/feature-sync-800.webp 800w, images/feature-sync-1200.webp 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw">
+                <img class="gallery__thumb" src="images/feature-sync-800.jpg" srcset="images/feature-sync-480.jpg 480w, images/feature-sync-800.jpg 800w, images/feature-sync-1200.jpg 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw" width="1200" height="900" alt="Two phone screens: a book page at page 142 and an audiobook player at the same place." loading="lazy" decoding="async">
+              </picture>
+              <span class="gallery__caption">Keep your place</span>
+            </a>
+          </li>
+          <li class="gallery__item">
+            <a class="gallery__link" href="images/feature-offline-1200.jpg" data-large="images/feature-offline-1200" data-caption="Download books and read or listen offline.">
+              <picture>
+                <source type="image/avif" srcset="images/feature-offline-480.avif 480w, images/feature-offline-800.avif 800w, images/feature-offline-1200.avif 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw">
+                <source type="image/webp" srcset="images/feature-offline-480.webp 480w, images/feature-offline-800.webp 800w, images/feature-offline-1200.webp 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw">
+                <img class="gallery__thumb" src="images/feature-offline-800.jpg" srcset="images/feature-offline-480.jpg 480w, images/feature-offline-800.jpg 800w, images/feature-offline-1200.jpg 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw" width="1200" height="900" alt="A phone screen titled Downloads, listing four books saved to the device." loading="lazy" decoding="async">
+              </picture>
+              <span class="gallery__caption">Offline downloads</span>
+            </a>
+          </li>
+          <li class="gallery__item">
+            <a class="gallery__link" href="images/feature-settings-1200.jpg" data-large="images/feature-settings-1200" data-caption="Reading settings: text size, page colour and a dyslexia-friendly font.">
+              <picture>
+                <source type="image/avif" srcset="images/feature-settings-480.avif 480w, images/feature-settings-800.avif 800w, images/feature-settings-1200.avif 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw">
+                <source type="image/webp" srcset="images/feature-settings-480.webp 480w, images/feature-settings-800.webp 800w, images/feature-settings-1200.webp 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw">
+                <img class="gallery__thumb" src="images/feature-settings-800.jpg" srcset="images/feature-settings-480.jpg 480w, images/feature-settings-800.jpg 800w, images/feature-settings-1200.jpg 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw" width="1200" height="900" alt="A reading settings panel with a text size slider, page colours and fonts." loading="lazy" decoding="async">
+              </picture>
+              <span class="gallery__caption">Reading settings</span>
+            </a>
+          </li>
+          <li class="gallery__item">
+            <a class="gallery__link" href="images/feature-family-1200.jpg" data-large="images/feature-family-1200" data-caption="Five profiles on one Family plan, with kids profiles.">
+              <picture>
+                <source type="image/avif" srcset="images/feature-family-480.avif 480w, images/feature-family-800.avif 800w, images/feature-family-1200.avif 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw">
+                <source type="image/webp" srcset="images/feature-family-480.webp 480w, images/feature-family-800.webp 800w, images/feature-family-1200.webp 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw">
+                <img class="gallery__thumb" src="images/feature-family-800.jpg" srcset="images/feature-family-480.jpg 480w, images/feature-family-800.jpg 800w, images/feature-family-1200.jpg 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw" width="1200" height="900" alt="A tablet screen asking Who is reading, with five profile circles." loading="lazy" decoding="async">
+              </picture>
+              <span class="gallery__caption">Family profiles</span>
+            </a>
+          </li>
+          <li class="gallery__item">
+            <a class="gallery__link" href="images/about-harbour-1200.jpg" data-large="images/about-harbour-1200" data-caption="Where it began: the morning ferry across the harbour.">
+              <picture>
+                <source type="image/avif" srcset="images/about-harbour-480.avif 480w, images/about-harbour-800.avif 800w, images/about-harbour-1200.avif 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw">
+                <source type="image/webp" srcset="images/about-harbour-480.webp 480w, images/about-harbour-800.webp 800w, images/about-harbour-1200.webp 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw">
+                <img class="gallery__thumb" src="images/about-harbour-800.jpg" srcset="images/about-harbour-480.jpg 480w, images/about-harbour-800.jpg 800w, images/about-harbour-1200.jpg 1200w" sizes="(min-width: 1280px) 384px, (min-width: 769px) 31vw, (min-width: 481px) 47vw, 100vw" width="1200" height="900" alt="Illustration of a blue and gold ferry crossing a calm harbour at sunrise." loading="lazy" decoding="async">
+              </picture>
+              <span class="gallery__caption">Where it began</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--mist" aria-labelledby="covers-title">
+      <div class="container">
+        <div class="section__header">
+          <h2 id="covers-title">Book covers</h2>
+          <p class="section__intro">Popular titles from the library. These books are fictional.</p>
+        </div>
+        <ul class="gallery gallery--covers" data-gallery>
+          <li class="gallery__item">
+            <a class="gallery__link" href="images/covers/cover-1-400.jpg" data-large="images/covers/cover-1-400" data-caption="The Tide Keeper by Mara Ellison.">
+              <picture>
+                <source type="image/avif" srcset="images/covers/cover-1-200.avif 200w, images/covers/cover-1-400.avif 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+                <source type="image/webp" srcset="images/covers/cover-1-200.webp 200w, images/covers/cover-1-400.webp 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+                <img class="gallery__thumb" src="images/covers/cover-1-200.jpg" srcset="images/covers/cover-1-200.jpg 200w, images/covers/cover-1-400.jpg 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw" width="400" height="600" alt="Book cover of The Tide Keeper." loading="lazy" decoding="async">
+              </picture>
+              <span class="gallery__caption">The Tide Keeper</span>
+            </a>
+          </li>
+          <li class="gallery__item">
+            <a class="gallery__link" href="images/covers/cover-2-400.jpg" data-large="images/covers/cover-2-400" data-caption="Nine Ferries to Morning by Dev Okafor.">
+              <picture>
+                <source type="image/avif" srcset="images/covers/cover-2-200.avif 200w, images/covers/cover-2-400.avif 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+                <source type="image/webp" srcset="images/covers/cover-2-200.webp 200w, images/covers/cover-2-400.webp 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+                <img class="gallery__thumb" src="images/covers/cover-2-200.jpg" srcset="images/covers/cover-2-200.jpg 200w, images/covers/cover-2-400.jpg 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw" width="400" height="600" alt="Book cover of Nine Ferries to Morning." loading="lazy" decoding="async">
+              </picture>
+              <span class="gallery__caption">Nine Ferries to Morning</span>
+            </a>
+          </li>
+          <li class="gallery__item">
+            <a class="gallery__link" href="images/covers/cover-3-400.jpg" data-large="images/covers/cover-3-400" data-caption="A Quiet Kind of Brave by Lena Whitlock.">
+              <picture>
+                <source type="image/avif" srcset="images/covers/cover-3-200.avif 200w, images/covers/cover-3-400.avif 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+                <source type="image/webp" srcset="images/covers/cover-3-200.webp 200w, images/covers/cover-3-400.webp 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+                <img class="gallery__thumb" src="images/covers/cover-3-200.jpg" srcset="images/covers/cover-3-200.jpg 200w, images/covers/cover-3-400.jpg 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw" width="400" height="600" alt="Book cover of A Quiet Kind of Brave." loading="lazy" decoding="async">
+              </picture>
+              <span class="gallery__caption">A Quiet Kind of Brave</span>
+            </a>
+          </li>
+          <li class="gallery__item">
+            <a class="gallery__link" href="images/covers/cover-4-400.jpg" data-large="images/covers/cover-4-400" data-caption="The Mapmaker of Wattle Creek by J. R. Halloran.">
+              <picture>
+                <source type="image/avif" srcset="images/covers/cover-4-200.avif 200w, images/covers/cover-4-400.avif 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+                <source type="image/webp" srcset="images/covers/cover-4-200.webp 200w, images/covers/cover-4-400.webp 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+                <img class="gallery__thumb" src="images/covers/cover-4-200.jpg" srcset="images/covers/cover-4-200.jpg 200w, images/covers/cover-4-400.jpg 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw" width="400" height="600" alt="Book cover of The Mapmaker of Wattle Creek." loading="lazy" decoding="async">
+              </picture>
+              <span class="gallery__caption">The Mapmaker of Wattle Creek</span>
+            </a>
+          </li>
+          <li class="gallery__item">
+            <a class="gallery__link" href="images/covers/cover-5-400.jpg" data-large="images/covers/cover-5-400" data-caption="Small Hours, Big Sky by Priya Nair.">
+              <picture>
+                <source type="image/avif" srcset="images/covers/cover-5-200.avif 200w, images/covers/cover-5-400.avif 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+                <source type="image/webp" srcset="images/covers/cover-5-200.webp 200w, images/covers/cover-5-400.webp 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+                <img class="gallery__thumb" src="images/covers/cover-5-200.jpg" srcset="images/covers/cover-5-200.jpg 200w, images/covers/cover-5-400.jpg 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw" width="400" height="600" alt="Book cover of Small Hours, Big Sky." loading="lazy" decoding="async">
+              </picture>
+              <span class="gallery__caption">Small Hours, Big Sky</span>
+            </a>
+          </li>
+          <li class="gallery__item">
+            <a class="gallery__link" href="images/covers/cover-6-400.jpg" data-large="images/covers/cover-6-400" data-caption="How Octopuses Dream by Dr Tomás Reyes.">
+              <picture>
+                <source type="image/avif" srcset="images/covers/cover-6-200.avif 200w, images/covers/cover-6-400.avif 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+                <source type="image/webp" srcset="images/covers/cover-6-200.webp 200w, images/covers/cover-6-400.webp 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw">
+                <img class="gallery__thumb" src="images/covers/cover-6-200.jpg" srcset="images/covers/cover-6-200.jpg 200w, images/covers/cover-6-400.jpg 400w" sizes="(min-width: 1280px) 176px, (min-width: 769px) 14vw, (min-width: 481px) 30vw, 45vw" width="400" height="600" alt="Book cover of How Octopuses Dream." loading="lazy" decoding="async">
+              </picture>
+              <span class="gallery__caption">How Octopuses Dream</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Video ===== -->
+    <section class="section" aria-labelledby="gallery-video-title">
+      <div class="container container--narrow">
+        <div class="section__header">
+          <h2 id="gallery-video-title">Promotional video</h2>
+        </div>
+        <figure class="video">
+          <video class="video__player" controls preload="none" playsinline width="1280" height="720" poster="images/promo-poster.jpg">
+            <source src="media/storyharbour-promo.webm" type="video/webm">
+            <source src="media/storyharbour-promo.mp4" type="video/mp4">
+            <track kind="captions" src="media/storyharbour-promo.en.vtt" srclang="en" label="English">
+            <p>Your browser cannot play this video. <a href="media/storyharbour-promo.mp4">Download the video (MP4, 20 seconds)</a>.</p>
+          </video>
+          <figcaption class="video__caption">A 20-second tour of StoryHarbour. The video has no sound; captions are available, and the transcript is on the <a href="index.html#video-title">home page</a>.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Lightbox: filled in and opened by main.js ===== -->
+    <dialog class="lightbox" aria-labelledby="lightbox-caption" data-lightbox>
+      <div class="lightbox__inner">
+        <button class="lightbox__close" type="button" data-lightbox-close><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg><span class="visually-hidden">Close the larger picture</span></button>
+        <picture>
+          <source type="image/avif" srcset="images/hero-800.avif" data-lightbox-avif>
+          <source type="image/webp" srcset="images/hero-800.webp" data-lightbox-webp>
+          <img class="lightbox__image" src="images/hero-800.jpg" width="1600" height="1200" alt="" data-lightbox-img>
+        </picture>
+        <div class="lightbox__bar">
+          <button class="lightbox__nav" type="button" data-lightbox-prev><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg><span class="visually-hidden">Previous picture</span></button>
+          <p class="lightbox__caption" id="lightbox-caption" data-lightbox-caption></p>
+          <p class="lightbox__count" data-lightbox-count></p>
+          <button class="lightbox__nav lightbox__nav--next" type="button" data-lightbox-next><svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg><span class="visually-hidden">Next picture</span></button>
+        </div>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- ===== Site footer: identical on every page ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__about">
+          <p class="brand site-footer__brand">
+            <svg class="brand__mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false">
+              <rect width="40" height="40" rx="9" fill="#123f85"/>
+              <path d="M20 12.5c-3-2.2-6.4-2.9-10-2.5v13c3.6-.4 7 .3 10 2.5 3-2.2 6.4-2.9 10-2.5V10c-3.6-.4-7 .3-10 2.5z" fill="none" stroke="#f4b92f" stroke-width="2.4" stroke-linejoin="round"/>
+              <path d="M20 12.5v13" fill="none" stroke="#f4b92f" stroke-width="2.4"/>
+              <path d="M8.5 31.5c1.9-1.7 3.8-1.7 5.75 0s3.85 1.7 5.75 0 3.8-1.7 5.75 0 3.85 1.7 5.75 0" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+            </svg>
+            <span class="brand__name">StoryHarbour</span>
+          </p>
+          <!-- PERSONALISE: footer description -->
+          <p class="site-footer__blurb">Unlimited ebooks and audiobooks for one monthly price. Made in Sydney for readers and listeners across Australia.</p>
+        </div>
+
+        <nav aria-label="Explore">
+          <h2 class="site-footer__title">Explore</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="index.html">Home</a></li>
+            <li><a class="site-footer__link" href="plans.html">Plans &amp; Pricing</a></li>
+            <li><a class="site-footer__link" href="features.html">How It Works</a></li>
+            <li><a class="site-footer__link" href="gallery.html">Gallery</a></li>
+          </ul>
+        </nav>
+
+        <nav aria-label="Company">
+          <h2 class="site-footer__title">Company</h2>
+          <ul class="site-footer__list">
+            <li><a class="site-footer__link" href="about.html">About</a></li>
+            <li><a class="site-footer__link" href="faq.html">FAQ</a></li>
+            <li><a class="site-footer__link" href="privacy.html">Privacy, terms and credits</a></li>
+          </ul>
+        </nav>
+
+        <div>
+          <h2 class="site-footer__title">Need help?</h2>
+          <!-- PERSONALISE: contact details (these are fictional) -->
+          <address>
+            <a class="site-footer__link" href="contact.html">Contact us</a><br>
+            <a class="site-footer__link" href="mailto:hello@storyharbour.example">hello@storyharbour.example</a><br>
+            <a class="site-footer__link" href="tel:+61255500142">(02) 5550 0142</a>
+          </address>
+          <!-- PERSONALISE: social media links. StoryHarbour is fictional, so these open each platform's home page. -->
+          <ul class="social social--footer" aria-label="StoryHarbour on social media">
+            <li><a class="social__link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4"/><path d="m8.2 13.2 7.6 4.4"/></svg>Instagram<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            <li><a class="social__link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4"/><path d="m8.2 13.2 7.6 4.4"/></svg>Facebook<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+            <li><a class="social__link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><svg class="icon icon--small" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="m8.2 10.8 7.6-4.4"/><path d="m8.2 13.2 7.6 4.4"/></svg>YouTube<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p>&copy; <span data-year>2026</span> StoryHarbour. Prices are in Australian dollars and include GST.</p>
+        <!-- PERSONALISE: student details -->
+        <p>StoryHarbour is a fictional business. This website is a student project for ICT726 Web Development (Assessment 3) by Parth Pravin Kerai, student ID 20037757.</p>
+      </div>
+    </div>
+
+    <!-- Back to top: fixed to the corner of the screen. main.js shows it after
+         the visitor scrolls down. It sits inside the footer landmark so that
+         screen reader users can find it with the rest of the footer links. -->
+    <a class="back-to-top" href="#top" data-back-to-top>
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 20V5"/><path d="m5.5 11.5 6.5-6.5 6.5 6.5"/></svg>
+      <span class="visually-hidden">Back to top</span>
+    </a>
+  </footer>
+</body>
+</html>
